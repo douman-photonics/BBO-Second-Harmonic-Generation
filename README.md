@@ -80,10 +80,11 @@ The nonlinear tensor coefficients are model inputs and should be interpreted acc
 - `exportgraphics`
 ## Author
 
-**Douman**
+**Douman**  
+PhD Student in Photonics  
+University of Tabriz
 
-M.Sc. in Photonics  
-Research Interests: Photonic Crystals, Computational Photonics, Numerical Electromagnetics, and Optical Physics.
+Research Interests: Photonic Crystals, Nonlinear Optics, Excitonic Physics, and Scientific Computing.
 
 ## Reference
 
