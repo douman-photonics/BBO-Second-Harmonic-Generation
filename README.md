@@ -78,6 +78,12 @@ The nonlinear tensor coefficients are model inputs and should be interpreted acc
 - MATLAB
 - `fzero`
 - `exportgraphics`
+## Author
+
+**Douman**
+
+M.Sc. in Photonics  
+Research Interests: Photonic Crystals, Computational Photonics, Numerical Electromagnetics, and Optical Physics.
 
 ## Reference
 
