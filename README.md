@@ -56,7 +56,7 @@ The simulation generates the following figures:
 
 For a fundamental wavelength of 1064 nm, the calculated phase-matching angle is approximately:
 
-**22.782 degrees**
+**$22.782^{\circ}$**
 
 The second-harmonic intensity under the selected simulation conditions is approximately:
 
