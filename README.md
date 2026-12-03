@@ -1,4 +1,3 @@
-
 # Second Harmonic Generation in BBO Crystal
 
 ## Overview
@@ -22,7 +21,7 @@ The main physical parameters are:
 | Crystal | BBO |
 | Phase-matching type | Type-I (oo -> e) |
 | Crystal length | 1 mm |
-| Fundamental intensity | 1e8 W/m^2 |
+| Fundamental intensity | 1e8 W/m² |
 | Nonlinear coefficient | Angle-dependent |
 
 The effective extraordinary refractive index is calculated as a function of the propagation angle.
@@ -46,21 +45,25 @@ The simulation generates the following figures:
 
 ### Phase-Matching Factor
 
-![Phase-Matching Factor](Results/BBO_Phase_Matching_Factor.png)
+<p align="center">
+  <img src="Results/BBO_Phase_Matching_Factor.png" width="400">
+</p>
 
 ### Second-Harmonic Intensity vs Crystal Angle
 
-![SHG Intensity](Results/BBO_SHG_vs_Angle.png)
+<p align="center">
+  <img src="Results/BBO_SHG_vs_Angle.png" width="400">
+</p>
 
 ## Simulation Results
 
 For a fundamental wavelength of 1064 nm, the calculated phase-matching angle is approximately:
 
-**$22.782^{\circ}$**
+**$$22.782^{\circ}$$**
 
 The second-harmonic intensity under the selected simulation conditions is approximately:
 
-**$231.44 \, \mathrm{W/m^2}$**
+**$$231.44\,\mathrm{W/m^2}$$**
 
 ## Model Assumptions
 
@@ -78,6 +81,7 @@ The nonlinear tensor coefficients are model inputs and should be interpreted acc
 - MATLAB
 - `fzero`
 - `exportgraphics`
+
 ## Author
 
 **Douman**  
